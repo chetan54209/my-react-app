@@ -1,15 +1,11 @@
-function EmployeeCard({employee}) {
+function EmployeeCard({ employee }) {
   return (
     <div className="employee-card">
-       <h2>{employee.name}</h2>
-       <p>{employee.designation}</p>
-       <p>Status: {employee.isActive ? "Active" : "Inactive"}</p>
-       <h4>Skills</h4>
-       {employee.skills.map(skills =>{
-        <span key={skills}>{skills}</span>
-       })}
+      <h3>{employee.name}</h3>
+      <p>{employee.role}</p>
+      <p>{employee.department}</p>
+      <span className="status">{employee.status}</span>
     </div>
-    
   );
 }
 export default EmployeeCard;
