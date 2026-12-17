@@ -1,4 +1,4 @@
 function Footer() {
-  return <footer>Copyright 2026</footer>;
+  return <footer className="app-footer">Copyright 2026 PeopleHub</footer>;
 }
 export default Footer;
